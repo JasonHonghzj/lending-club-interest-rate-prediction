@@ -148,6 +148,7 @@ The project also examines how model predictions change when individual borrower 
 
 ```text
 .
+├── .gitignore  
 ├── lending_club_analysis_v2.ipynb  
 ├── additional_eda_data_quality  
 ├── average_interest_rate_by_issue_time  
@@ -167,8 +168,8 @@ The project also examines how model predictions change when individual borrower 
 Clone the repository:
 
 ```bash
-git clone <your-repository-url>
-cd <your-repository-name>
+git clone https://github.com/JasonHonghzj/lending-club-interest-rate-prediction.git
+cd "lending-club-interest-rate-prediction"
 ```
 
 Install the required Python packages:
